@@ -97,6 +97,13 @@ const QuestionsScreen: React.FC = () => {
                         <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg>
                      </div>
                   </div>
+                  {q.image && (
+                    <img
+                      src={q.image}
+                      alt="תרשים לשאלה"
+                      className="rounded-xl border border-slate-200 dark:border-slate-700 max-h-40 w-auto"
+                    />
+                  )}
                   {q.isHachana && (
                     <div>
                        <span className="inline-flex px-2 py-0.5 bg-amber-100 dark:bg-amber-900/30 text-amber-700 dark:text-amber-400 text-xs font-bold rounded-md border border-amber-200 dark:border-amber-800">

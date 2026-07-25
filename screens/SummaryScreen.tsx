@@ -41,6 +41,14 @@ const SummaryItem: React.FC<{ item: HistoryItem }> = ({ item }) => {
             {item.question.question}
           </p>
 
+          {item.question.image && (
+            <img
+              src={item.question.image}
+              alt="תרשים לשאלה"
+              className="rounded-xl border border-slate-200 dark:border-slate-700 max-h-56 w-auto"
+            />
+          )}
+
           {item.question.type === 'order' ? (
             <div className="space-y-4 pt-2 border-t border-slate-100 dark:border-slate-700">
               <div className="space-y-2">

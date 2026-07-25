@@ -24,6 +24,7 @@ export const IDF_TOPICS = Object.entries(topicsModules).map(([path, mod]: [strin
           .filter((p: any) => p && typeof p.term === 'string' && typeof p.match === 'string')
           .map((p: any) => ({ term: p.term, match: p.match }))
       : undefined,
+    image: typeof q.image === 'string' ? q.image : undefined,
     isHachana: q.isHachana,
     isBahad: q.isBahad
   })) : [];

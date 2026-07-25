@@ -15,6 +15,8 @@ export interface Question {
   orders?: string[];
   /** For 'match' questions: pairs of (term, match) the user has to align via dropdowns. */
   pairs?: MatchPair[];
+  /** Optional image (public URL path) shown with the question, e.g. "/topografia/q2.png". */
+  image?: string;
   isHachana?: boolean;
   isBahad?: boolean;
 }

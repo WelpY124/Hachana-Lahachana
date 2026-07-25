@@ -118,6 +118,13 @@ const QuizScreen: React.FC = () => {
           <h2 className="text-2xl font-extrabold text-slate-900 dark:text-white leading-tight">
             {question.question}
           </h2>
+          {question.image && (
+            <img
+              src={question.image}
+              alt="תרשים לשאלה"
+              className="rounded-2xl border border-slate-200 dark:border-slate-700 max-h-72 w-auto mx-auto"
+            />
+          )}
           <div className="flex flex-wrap gap-2">
             {question.isHachana && (
               <div className="inline-flex px-3 py-1 bg-amber-100 dark:bg-amber-900/30 text-amber-700 dark:text-amber-400 text-xs font-bold rounded-lg border border-amber-200 dark:border-amber-800">

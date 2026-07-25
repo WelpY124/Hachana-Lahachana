@@ -48,6 +48,12 @@ const TOPIC_STYLES: Record<string, { icon: string; gradient: string; text: strin
     text: 'text-sky-600 dark:text-sky-400',
     shadow: 'shadow-sky-200/50 dark:shadow-none'
   },
+  'טופוגרפיה': {
+    icon: '⛰️',
+    gradient: 'from-amber-100 to-amber-50 dark:from-amber-900/30 dark:to-amber-800/10',
+    text: 'text-amber-700 dark:text-amber-400',
+    shadow: 'shadow-amber-200/50 dark:shadow-none'
+  },
   'שאלות בהד': {
     icon: '🎖️',
     gradient: 'from-lime-100 to-lime-50 dark:from-lime-900/30 dark:to-lime-800/10',
