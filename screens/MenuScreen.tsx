@@ -60,6 +60,12 @@ const TOPIC_STYLES: Record<string, { icon: string; gradient: string; text: strin
     text: 'text-lime-700 dark:text-lime-400',
     shadow: 'shadow-lime-200/50 dark:shadow-none'
   },
+  'שאלות בה״ד נוסף': {
+    icon: '🏛️',
+    gradient: 'from-teal-100 to-teal-50 dark:from-teal-900/30 dark:to-teal-800/10',
+    text: 'text-teal-700 dark:text-teal-400',
+    shadow: 'shadow-teal-200/50 dark:shadow-none'
+  },
   'מבחן אמצע': {
     icon: '⏱️',
     gradient: 'from-cyan-100 to-cyan-50 dark:from-cyan-900/30 dark:to-cyan-800/10',
